@@ -1,12 +1,7 @@
-Release song - TBD
+# Haspr Browser Extension v5.18.1
 
-# v5.17.&
-Passbolt 5.17.1 bumps the passbolt-styleguide dependency to the v5.17.2 to improve autofill performances and improve error messaging relative to passkeys.
+Release v5.18.1 updates extension name and description translations across all locale catalogs.
 
-## Changelogs
-### Fixed
-PB-55748 Upgrade passbolt-styleguide to v5.17.2
-
-### Maintenance
-PB-55514 Improve autofill performances and skip disabled inputs
-PB-55543 Clarify WebAuthn error on the MFA organisation settings page
+## What's Changed
+- **Locale Translations Fixed**: Renamed application name and description in all 17 supported language catalogs (`de`, `fr`, `es`, `it`, `ja`, `ko`, `nl`, `pl`, `pt`, `ru`, `sv`, `cs`, `lt`, `ro`, `sl`, `uk`, `en`) from Passbolt to Haspr.
+- **Store Packages & Releases**: Fully updated packages with clean Haspr branding on all locales.
