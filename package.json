@@ -20,7 +20,7 @@
     "jssha": "~3.3.1",
     "kdbxweb": "2.1.1",
     "openpgp": "^6.1.1",
-    "papaparse": "^5.5.2",
+    "papaparse": "^5.7.1",
     "haspr-styleguide": "github:haspr-dev/haspr-styleguide#master",
     "react": "^18.3.1",
     "react-dom": "^18.3.1",
